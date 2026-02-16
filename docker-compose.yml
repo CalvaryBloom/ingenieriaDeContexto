@@ -1,0 +1,11 @@
+services:
+  web:
+    build: .
+    container_name: backend_django
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    command: python manage.py runserver 0.0.0.0:8000
+    stdin_open: true
+    tty: true
